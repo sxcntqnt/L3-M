@@ -15,37 +15,37 @@
 ---
 
 ## betgr8 (https://lite.betgr8.com/ke/?force=1#/)
-- UsernameInput: ❌
-- SportDropdown: ❌
-- DatePicker: ❌
-- SearchButton: ❌
-- Spread: ❌
 - Totals: ❌
 - BetHistory: ❌
 - LiveEvent: ❌
-- PasswordInput: ❌
 - LoginButton: ❌
-- Moneyline: ❌
+- SportDropdown: ❌
+- Spread: ❌
 - BetButton: ❌
+- UsernameInput: ❌
+- PasswordInput: ❌
+- DatePicker: ❌
+- SearchButton: ❌
+- Moneyline: ❌
 Overall: ❌ Failed
 
 ## betway (https://www.betway.com)
+- LoginButton: ❌
+- SportDropdown: ❌
+- DatePicker: ❌
+- SearchButton: ❌
 - Moneyline: ❌
+- BetHistory: ❌
+- UsernameInput: ❌
+- PasswordInput: ❌
 - Spread: ❌
 - Totals: ❌
 - BetButton: ❌
-- UsernameInput: ❌
-- PasswordInput: ❌
-- DatePicker: ❌
-- SearchButton: ❌
-- BetHistory: ❌
 - LiveEvent: ❌
-- LoginButton: ❌
-- SportDropdown: ❌
 Overall: ❌ Failed
 
 ## dimbakenya (https://www.dimbakenya.com/)
-- Fetch error: failed to fetch "https://www.dimbakenya.com/": Get "https://www.dimbakenya.com/": dial tcp: lookup www.dimbakenya.com on 127.0.0.53:53: no such host
+- Fetch error: failed to fetch "https://www.dimbakenya.com/": Get "https://www.dimbakenya.com/": dial tcp: lookup www.dimbakenya.com on 127.0.0.100:53: no such host
 Overall: ❌ Failed
 
 ## inbetkenya (https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1)
@@ -53,18 +53,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## ligibet (https://www.ligibet.com)
+- BetButton: ❌
+- BetHistory: ❌
 - LoginButton: ❌
-- DatePicker: ❌
 - SearchButton: ❌
-- Moneyline: ❌
 - Spread: ❌
+- Totals: ❌
+- LiveEvent: ❌
 - UsernameInput: ❌
 - PasswordInput: ❌
 - SportDropdown: ❌
-- Totals: ❌
-- BetButton: ❌
-- BetHistory: ❌
-- LiveEvent: ❌
+- DatePicker: ❌
+- Moneyline: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -72,21 +72,21 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## saharagames (https://m-ke.saharagames.com/en)
-- Fetch error: failed to fetch "https://m-ke.saharagames.com/en": Get "https://m-ke.saharagames.com/en": dial tcp: lookup m-ke.saharagames.com on 127.0.0.53:53: no such host
+- Fetch error: failed to fetch "https://m-ke.saharagames.com/en": Get "https://m-ke.saharagames.com/en": dial tcp: lookup m-ke.saharagames.com on 127.0.0.100:53: no such host
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)
-- SearchButton: ❌
-- Spread: ❌
-- BetHistory: ❌
-- LiveEvent: ❌
+- PasswordInput: ❌
+- SportDropdown: ❌
 - DatePicker: ❌
+- SearchButton: ❌
 - Moneyline: ❌
 - Totals: ❌
-- BetButton: ❌
+- BetHistory: ❌
+- LiveEvent: ❌
 - UsernameInput: ❌
-- PasswordInput: ❌
 - LoginButton: ❌
-- SportDropdown: ❌
+- Spread: ❌
+- BetButton: ❌
 Overall: ❌ Failed
 

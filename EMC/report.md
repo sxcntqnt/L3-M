@@ -15,33 +15,33 @@
 ---
 
 ## betgr8 (https://lite.betgr8.com/ke/?force=1#/)
-- UsernameInput: ❌
-- PasswordInput: ❌
 - SportDropdown: ❌
-- SearchButton: ❌
-- Moneyline: ❌
+- DatePicker: ❌
+- Spread: ❌
+- BetButton: ❌
 - BetHistory: ❌
 - LiveEvent: ❌
 - LoginButton: ❌
-- DatePicker: ❌
-- Spread: ❌
+- SearchButton: ❌
+- Moneyline: ❌
 - Totals: ❌
-- BetButton: ❌
+- UsernameInput: ❌
+- PasswordInput: ❌
 Overall: ❌ Failed
 
 ## betway (https://www.betway.com)
-- SearchButton: ❌
-- Moneyline: ❌
-- Spread: ❌
+- SportDropdown: ❌
 - Totals: ❌
 - BetButton: ❌
-- LoginButton: ❌
-- DatePicker: ❌
 - BetHistory: ❌
 - LiveEvent: ❌
 - UsernameInput: ❌
+- DatePicker: ❌
+- SearchButton: ❌
+- Moneyline: ❌
+- Spread: ❌
 - PasswordInput: ❌
-- SportDropdown: ❌
+- LoginButton: ❌
 Overall: ❌ Failed
 
 ## dimbakenya (https://www.dimbakenya.com/)
@@ -53,18 +53,18 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## ligibet (https://www.ligibet.com)
-- PasswordInput: ❌
-- LoginButton: ❌
-- SportDropdown: ❌
-- DatePicker: ❌
 - Moneyline: ❌
 - Totals: ❌
 - BetButton: ❌
+- LiveEvent: ❌
 - UsernameInput: ❌
 - SearchButton: ❌
 - Spread: ❌
 - BetHistory: ❌
-- LiveEvent: ❌
+- PasswordInput: ❌
+- LoginButton: ❌
+- SportDropdown: ❌
+- DatePicker: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -76,17 +76,17 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)
-- UsernameInput: ❌
-- PasswordInput: ❌
-- LoginButton: ❌
-- SearchButton: ❌
+- Moneyline: ❌
 - Spread: ❌
 - Totals: ❌
 - BetButton: ❌
-- SportDropdown: ❌
-- DatePicker: ❌
-- Moneyline: ❌
 - BetHistory: ❌
+- UsernameInput: ❌
+- SportDropdown: ❌
+- SearchButton: ❌
 - LiveEvent: ❌
+- PasswordInput: ❌
+- LoginButton: ❌
+- DatePicker: ❌
 Overall: ❌ Failed
 

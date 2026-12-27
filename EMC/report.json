@@ -676,7 +676,7 @@
       "results": [
         {
           "label": "Fetch error",
-          "status": "failed to fetch \"https://www.dimbakenya.com/\": Get \"https://www.dimbakenya.com/\": dial tcp: lookup www.dimbakenya.com on 127.0.0.53:53: no such host"
+          "status": "failed to fetch \"https://www.dimbakenya.com/\": Get \"https://www.dimbakenya.com/\": dial tcp: lookup www.dimbakenya.com on 127.0.0.100:53: no such host"
         }
       ],
       "all_pass": false
@@ -1017,11 +1017,11 @@
           "status": "❌"
         },
         {
-          "label": "BetHistory",
+          "label": "BetButton",
           "status": "❌"
         },
         {
-          "label": "BetButton",
+          "label": "BetHistory",
           "status": "❌"
         }
       ],
@@ -1044,7 +1044,7 @@
       "results": [
         {
           "label": "Fetch error",
-          "status": "failed to fetch \"https://m-ke.saharagames.com/en\": Get \"https://m-ke.saharagames.com/en\": dial tcp: lookup m-ke.saharagames.com on 127.0.0.53:53: no such host"
+          "status": "failed to fetch \"https://m-ke.saharagames.com/en\": Get \"https://m-ke.saharagames.com/en\": dial tcp: lookup m-ke.saharagames.com on 127.0.0.100:53: no such host"
         }
       ],
       "all_pass": false
@@ -2062,7 +2062,7 @@
       "results": [
         {
           "label": "Fetch error",
-          "status": "failed to fetch \"https://www.dimbakenya.com/\": Get \"https://www.dimbakenya.com/\": dial tcp: lookup www.dimbakenya.com on 127.0.0.53:53: no such host"
+          "status": "failed to fetch \"https://www.dimbakenya.com/\": Get \"https://www.dimbakenya.com/\": dial tcp: lookup www.dimbakenya.com on 127.0.0.100:53: no such host"
         }
       ],
       "all_pass": false
@@ -2403,11 +2403,11 @@
           "status": "❌"
         },
         {
-          "label": "BetHistory",
+          "label": "BetButton",
           "status": "❌"
         },
         {
-          "label": "BetButton",
+          "label": "BetHistory",
           "status": "❌"
         }
       ],
@@ -2430,7 +2430,7 @@
       "results": [
         {
           "label": "Fetch error",
-          "status": "failed to fetch \"https://m-ke.saharagames.com/en\": Get \"https://m-ke.saharagames.com/en\": dial tcp: lookup m-ke.saharagames.com on 127.0.0.53:53: no such host"
+          "status": "failed to fetch \"https://m-ke.saharagames.com/en\": Get \"https://m-ke.saharagames.com/en\": dial tcp: lookup m-ke.saharagames.com on 127.0.0.100:53: no such host"
         }
       ],
       "all_pass": false

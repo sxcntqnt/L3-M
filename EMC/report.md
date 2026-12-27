@@ -185,7 +185,7 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## dimbakenya (https://www.dimbakenya.com/)
-- Fetch error: failed to fetch "https://www.dimbakenya.com/": Get "https://www.dimbakenya.com/": dial tcp: lookup www.dimbakenya.com on 127.0.0.53:53: no such host
+- Fetch error: failed to fetch "https://www.dimbakenya.com/": Get "https://www.dimbakenya.com/": dial tcp: lookup www.dimbakenya.com on 127.0.0.100:53: no such host
 Overall: ❌ Failed
 
 ## inbetkenya (https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1)
@@ -273,8 +273,8 @@ Overall: ❌ Failed
 - NotificationCenter.DismissButton: ❌
 - NotificationCenter.NotificationMessage: ❌
 - NotificationCenter.NotificationType: ❌
-- BetHistory: ❌
 - BetButton: ❌
+- BetHistory: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -282,7 +282,7 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## saharagames (https://m-ke.saharagames.com/en)
-- Fetch error: failed to fetch "https://m-ke.saharagames.com/en": Get "https://m-ke.saharagames.com/en": dial tcp: lookup m-ke.saharagames.com on 127.0.0.53:53: no such host
+- Fetch error: failed to fetch "https://m-ke.saharagames.com/en": Get "https://m-ke.saharagames.com/en": dial tcp: lookup m-ke.saharagames.com on 127.0.0.100:53: no such host
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)

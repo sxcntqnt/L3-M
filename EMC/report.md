@@ -15,31 +15,31 @@
 ---
 
 ## betgr8 (https://lite.betgr8.com/ke/?force=1#/)
-- LoginButton: ❌
-- SearchButton: ❌
 - Spread: ❌
 - BetButton: ❌
+- LoginButton: ❌
+- Moneyline: ❌
+- Totals: ❌
 - BetHistory: ❌
 - LiveEvent: ❌
 - UsernameInput: ❌
 - PasswordInput: ❌
 - SportDropdown: ❌
 - DatePicker: ❌
-- Moneyline: ❌
-- Totals: ❌
+- SearchButton: ❌
 Overall: ❌ Failed
 
 ## betway (https://www.betway.com)
 - UsernameInput: ❌
+- SportDropdown: ❌
+- DatePicker: ❌
+- Totals: ❌
+- BetButton: ❌
 - PasswordInput: ❌
 - LoginButton: ❌
-- DatePicker: ❌
 - SearchButton: ❌
 - Moneyline: ❌
 - Spread: ❌
-- Totals: ❌
-- SportDropdown: ❌
-- BetButton: ❌
 - BetHistory: ❌
 - LiveEvent: ❌
 Overall: ❌ Failed
@@ -49,22 +49,22 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## inbetkenya (https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1)
-- Fetch error: received HTTP 403 for "https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1"
+- Fetch error: failed to fetch "https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1": Get "https://www.inbetkenya.co.ke/index.php?action=sport&tz=3.0&set_default_tz=1": dial tcp: lookup www.inbetkenya.co.ke on 127.0.0.53:53: no such host
 Overall: ❌ Failed
 
 ## ligibet (https://www.ligibet.com)
-- UsernameInput: ❌
-- PasswordInput: ❌
-- LoginButton: ❌
 - DatePicker: ❌
-- SearchButton: ❌
-- BetButton: ❌
-- LiveEvent: ❌
-- SportDropdown: ❌
-- Moneyline: ❌
 - Spread: ❌
 - Totals: ❌
+- BetButton: ❌
 - BetHistory: ❌
+- LiveEvent: ❌
+- UsernameInput: ❌
+- LoginButton: ❌
+- SearchButton: ❌
+- Moneyline: ❌
+- PasswordInput: ❌
+- SportDropdown: ❌
 Overall: ❌ Failed
 
 ## parimatch (https://www.parimatch.com)
@@ -76,17 +76,17 @@ Overall: ❌ Failed
 Overall: ❌ Failed
 
 ## sportybet (https://www.sportybet.com/int/sport/football/live_list)
-- PasswordInput: ❌
-- LoginButton: ❌
-- Moneyline: ❌
-- BetButton: ❌
 - LiveEvent: ❌
 - UsernameInput: ❌
-- SportDropdown: ❌
+- PasswordInput: ❌
+- LoginButton: ❌
 - DatePicker: ❌
+- Moneyline: ❌
+- Totals: ❌
+- SportDropdown: ❌
 - SearchButton: ❌
 - Spread: ❌
-- Totals: ❌
+- BetButton: ❌
 - BetHistory: ❌
 Overall: ❌ Failed
 
